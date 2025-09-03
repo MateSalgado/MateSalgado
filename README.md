@@ -1,5 +1,5 @@
-## Hi there 👋
-
+# Hola, soy Mateo 👋
+- Estudiante de Ingenieria en Sistemas en ORT
 <!--
 **MateSalgado/MateSalgado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
